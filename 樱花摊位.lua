@@ -70,8 +70,8 @@ Actions={
 {Text="知道了",CloseOnClick=true,Callback=function()end},
 },
 }
-local m=s.HttpService local n=
-s.UserInputService
+local m=s.HttpService 
+local n=s.UserInputService
 local o=s.Players
 local p=s.ReplicatedStorage
 local q=s.RunService
